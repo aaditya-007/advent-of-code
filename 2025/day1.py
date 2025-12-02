@@ -28,4 +28,4 @@ def read_txt_file(file_path: str) -> str:
 
 
 
-print(read_txt_file("playground/list.txt"))
+print(read_txt_file("list.txt"))
